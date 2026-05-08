@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <meta name="author" content="ALEJANDRO DIAZ, MATEO HIGUERA , ALEJANDRO OLMOS">
+
+    <title>Dashboard | Inventario Pro</title>
+
+    <link rel="stylesheet" href="./css/styles_inventario.css">
+</head>
+
+<body>
+
+<main class="dashboard">
+
+    <header class="dashboard-header">
+
+        <section class="dashboard-info">
+
+            <h1>Inventario Pro</h1>
+
+            <p id="user-email"></p>
+
+        </section>
+
+        <nav class="dashboard-actions">
+
+            <button id="btn-logout">
+                Cerrar sesión
+            </button>
+
+        </nav>
+
+    </header>
+
+    <section class="dashboard-content">
+
+        <article class="product-form-card">
+
+            <header>
+                <h2>Registrar Producto</h2>
+            </header>
+
+            <form id="product-form">
+
+                <input type="hidden" id="product-id">
+
+                <fieldset>
+
+                    <label for="nombre">
+                        Nombre
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Nombre del producto"
+                        required
+                    >
+
+                </fieldset>
+
+                <fieldset>
+
+                    <label for="descripcion">
+                        Descripción
+                    </label>
+
+                    <textarea
+                        id="descripcion"
+                        placeholder="Detalles del producto"
+                    ></textarea>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <label for="precio">
+                        Precio
+                    </label>
+
+                    <input
+                        type="number"
+                        id="precio"
+                        placeholder="$0"
+                        required
+                    >
+
+                </fieldset>
+
+                <fieldset>
+
+                    <label for="cantidad">
+                        Cantidad
+                    </label>
+
+                    <input
+                        type="number"
+                        id="cantidad"
+                        placeholder="0"
+                        required
+                    >
+
+                </fieldset>
+
+                <fieldset>
+
+                    <label for="imagen_url">
+                        URL de imagen
+                    </label>
+
+                    <input
+                        type="url"
+                        id="imagen_url"
+                        placeholder="https://..."
+                    >
+
+                </fieldset>
+
+                <button type="submit">
+                    Guardar Producto
+                </button>
+
+            </form>
+
+        </article>
+
+        <section class="inventory-section">
+
+            <header>
+                <h2>Productos Registrados</h2>
+            </header>
+
+            <section id="inventory-list" class="inventory-grid">
+            </section>
+
+        </section>
+
+    </section>
+
+</main>
+
+<script type="module" src="./js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <meta name="author" content="ALEJANDRO DIAZ, MATEO HIGUERA , ALEJANDRO OLMOS">
+
+    <title>Registro | Inventario Pro</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+<main class="auth-layout">
+
+    <section class="auth-panel">
+
+        <header class="auth-header">
+            <h1>Crear Cuenta</h1>
+
+            <p>
+                Regístrate para administrar tus productos
+            </p>
+        </header>
+
+        <form id="register-form" class="auth-form">
+
+            <fieldset>
+
+                <label for="register-email">
+                    Correo electrónico
+                </label>
+
+                <input
+                    type="email"
+                    id="register-email"
+                    placeholder="usuario@correo.com"
+                    required
+                >
+
+            </fieldset>
+
+            <fieldset>
+
+                <label for="register-password">
+                    Contraseña
+                </label>
+
+                <input
+                    type="password"
+                    id="register-password"
+                    placeholder="Mínimo 6 caracteres"
+                    required
+                >
+
+            </fieldset>
+
+            <button type="submit">
+                Registrarse
+            </button>
+
+        </form>
+
+        <footer class="auth-footer">
+
+            <p>
+                ¿Ya tienes cuenta?
+                <a href="index.html">
+                    Iniciar sesión
+                </a>
+            </p>
+
+        </footer>
+
+    </section>
+
+</main>
+
+<script type="module" src="./js/auth.js"></script>
+
+</body>
+</html>
